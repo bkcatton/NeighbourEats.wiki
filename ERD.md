@@ -1,2 +1,2 @@
-![NeighborCooks-erd](https://user-images.githubusercontent.com/82767499/158890360-8a95a645-0415-4083-9ef0-0df2b2c228ef.jpg)
+![NeighbourCooks](https://user-images.githubusercontent.com/82767499/158899886-c53b9e0f-63db-4144-9b65-8be12e4462e5.jpg)
 
