@@ -8,6 +8,6 @@ Routes
 7. Vendors can upload a dish with title, type (drink, soup, appetizer, meal), description, price, serving size, images, country style, pick-up location, and available stock
 8. Vendor can view details of previously uploaded dishes
 9. Vendors can confirm or deny orders
-API Routes
+# API Routes
 - Buyers and vendors can send messages to each other [Twilio API]
 - Buyers and vendors can receive messages from each other [Twilio API]
