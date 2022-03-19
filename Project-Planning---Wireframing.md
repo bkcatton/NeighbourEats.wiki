@@ -18,3 +18,7 @@ Seller - orders to fufill
 ![login](https://user-images.githubusercontent.com/94859028/158846582-5c466b80-5a7f-4496-8772-8386863168f3.png)
 ![register](https://user-images.githubusercontent.com/94859028/158846584-521b1dc4-4a55-4535-8051-cef7691e48ac.png)
 ![Login_register](https://user-images.githubusercontent.com/94859028/158846588-8b774135-9c95-4e3f-b355-ee3671d92347.png)
+
+Buyer - Confirm Orders Page
+![loggedin_ pending orders](https://user-images.githubusercontent.com/94859028/159142024-e7d213af-4aa0-4508-89d3-ca9854ba937c.png)
+
