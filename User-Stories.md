@@ -11,3 +11,6 @@ Routes
 # API Routes
 - Buyers and vendors can send messages to each other [Twilio API]
 - Buyers and vendors can receive messages from each other [Twilio API]
+
+Logged in Buyer: userId = 2
+Logged in Vendor: userId = 1
