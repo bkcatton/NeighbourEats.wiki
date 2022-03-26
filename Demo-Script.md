@@ -8,7 +8,7 @@ Imagine you move to a new city and you miss your grandmas homecooked meals. Rest
 
 Walk-through of the main features (120-150 sec): tech stack, challenges
 
-Our app is built with React, Node, and express / postgres. Our styling is done mainly with the Material UI library. Our apps features are centered around the google maps api in order to render a map, fetch geocoordinates for addresses, and locate whereever you are in the world. 
-Lets say you just moved to NYC and are craving your grandmas homecooked sticky rice dumpling. Our app allows you to easily find your dish of choice 
+Our app is built with React, Node, and express / postgres. Our styling is done mainly with the Material UI library. Our apps features are centered around the google maps api in order to render a map, fetch geocoordinates for addresses, and locate where ever you are in the world. 
+Lets say you just moved to NYC and are craving your grandmas homecooked sticky rice dumpling. Our app allows you to easily find your dish of choice. You can easily apply filters suc
 
 Further developments (30-60 sec): in the future, we'd like to explore x and y, etc.
