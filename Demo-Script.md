@@ -27,6 +27,10 @@ Pay in cart using stripe demo card info
 go to previous order
 add a review
 
+Switch to vendor mode
+show the order that was just received
+add a new dish
+show on the map
 
 
 
