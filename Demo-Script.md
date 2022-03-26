@@ -38,3 +38,4 @@ show on the map
 Further developments (30-60 sec): in the future, we'd like to explore x and y, etc.
 only load options within view window of map
 better options for uploading images
+more features for user interaction (messages, exact pickup locations etc)
