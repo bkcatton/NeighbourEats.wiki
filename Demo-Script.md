@@ -14,11 +14,11 @@ Our app is built with React, Node, and express / postgres. Our styling is done m
 Lets say you just moved to NYC and are craving your grandmas homecooked tawainese food. Our app allows you to easily find your dish of choice. You can apply filters such as a search by the country of origin for each dish, a sort by ratings, and a search by distance, which allows you to narrow your search down to a certain radius. Our map allows you to browse and visually see the country of origin which is represented by the flag of each country. Not only can you browse for food with our app, you can also sign up as a vendor and upload a dish to sell your own homecooked food. 
 (show vendor mode switch in demo)
 
-in demo:
-1. search by distance first
-3. sort by rating
-4. search by Taiwan
-5. Select the dish with the highest rating
+1. in demo:
+1. 1. search by distance first
+1. 3. sort by rating
+1. 4. search by Taiwan
+1. 5. Select the dish with the highest rating
 
 I am pretty hungry, so lets add both dishes to the cart. 
 (in the cart)
