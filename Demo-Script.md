@@ -6,11 +6,11 @@ Hi everyone, we're the group behind NeighbourboodEats. My name is Albert and I'm
 
 For our project, we wanted to build an app that would allow neighbours to buy and sell homecooked food to each other. 
 So imagine you move to a new city and you miss your grandmas homecooked meals. You feel like restaurants just arent quite the same. 
-Using our map, you can easily find a replacement grandma in your new city selling her own homecooked dishes. ~~that might be just as good or maybe even better than your real grandma's homecooked dishes.~~
+Using our interactive map, you can easily find a replacement grandma in your new city selling her own homecooked dishes. ~~that might be just as good or maybe even better than your real grandma's homecooked dishes.~~
 
 ### Walk-through of the main features (120-150 sec): tech stack, challenges
 
-*~~Lets say you just moved to NYC and are craving your grandmas homecooked tawainese food.~~ Our interactive interface allows you to easily find what you're looking for. You can apply filters such as a search by the country of origin for each dish, a sort by ratings, and a search by distance, which allows you to narrow your search down to a certain radius. Our map allows you to browse and visually see the country of origin which is represented by the flag of each country. 
+*~~Lets say you just moved to NYC and are craving your grandmas homecooked tawainese food.interface allows you to easily find what you're looking for.~~ Using our app, you can search for dishes, sort by different fields such as ..., and filter vendors by their distance away from you~~, which allows you to narrow your search down to a certain radius.~~ Our map allows you to browse and visually see all the different dishes being sold, and each dish's cultural style represented by the country's flag. 
  
 (show vendor mode switch in demo)
 
