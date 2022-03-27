@@ -39,3 +39,4 @@ Further developments (30-60 sec): in the future, we'd like to explore x and y, e
 only load options within view window of map
 better options for uploading images
 more features for user interaction (messages, exact pickup locations etc)
+have a backup in place for if the google maps api goes down
