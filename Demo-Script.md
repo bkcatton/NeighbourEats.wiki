@@ -9,8 +9,6 @@ Imagine you move to a new city and you miss your grandmas homecooked meals. Rest
 
 ### Walk-through of the main features (120-150 sec): tech stack, challenges
 
-* Our app is built with React, Node, and express / postgres. Our styling is done mainly with the Material UI library. Our apps features are centered around the google maps api in order to render a map, fetch geocoordinates for addresses, and locate where ever you are in the world. 
-
 * Lets say you just moved to NYC and are craving your grandmas homecooked tawainese food. Our app allows you to easily find your dish of choice. You can apply filters such as a search by the country of origin for each dish, a sort by ratings, and a search by distance, which allows you to narrow your search down to a certain radius. Our map allows you to browse and visually see the country of origin which is represented by the flag of each country. Not only can you browse for food with our app, you can also sign up as a vendor and upload a dish to sell your own homecooked food. 
 (show vendor mode switch in demo)
 
@@ -32,8 +30,7 @@ in demo:
 * add a new dish
 * show on the map
 
-
-
+* Our app is built with React, Node, and express / postgres. Our styling is done mainly with the Material UI library. Our apps features are centered around the google maps api in order to render a map, fetch geocoordinates for addresses, and locate where ever you are in the world. 
 
 ### Further developments (30-60 sec): in the future, we'd like to explore x and y, etc.
 * only load options within view window of map
