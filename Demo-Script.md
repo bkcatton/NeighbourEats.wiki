@@ -30,7 +30,16 @@ in demo:
 * add a new dish
 * show on the map
 
+### Tech Stack
 * Our app is built with React, Node, and express / postgres. Our styling is done mainly with the Material UI library. Our apps features are centered around the google maps api in order to render a map, fetch geocoordinates for addresses, and locate where ever you are in the world. 
+
+### Challenges We Faced
+* Google maps api outage
+* Planned extensively before coding, using state management diagrams, ERD's, Route Planning, Wireframing
+
+### TeamWork
+* Pair programmed entire project so everyone could learn all aspects of the project
+
 
 ### Further developments (30-60 sec): in the future, we'd like to explore x and y, etc.
 * only load options within view window of map
