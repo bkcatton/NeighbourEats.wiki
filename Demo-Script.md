@@ -5,11 +5,12 @@ Hi everyone, we're the group behind NeighbourboodEats. My name is Albert and I'm
 ### Inspiration for the project (30-45 sec): the user story, pitch
 
 For our project, we wanted to build an app that would allow neighbours to buy and sell homecooked food to each other. 
-So imagine you move to a new city and you miss your grandmas homecooked meals. You feel like restaurants just arent quite the same. Using our app you can easily find a replacement grandma in your new city selling her homecooked dish that might be just as good or maybe even better than your real grandma's homecooked dishes. 
+So imagine you move to a new city and you miss your grandmas homecooked meals. ~~You feel like restaurants just arent quite the same. 
+Using our app you can easily find a replacement grandma in your new city selling her homecooked dish that might be just as good or maybe even better than your real grandma's homecooked dishes.~~
 
 ### Walk-through of the main features (120-150 sec): tech stack, challenges
 
-* Lets say you just moved to NYC and are craving your grandmas homecooked tawainese food. Our app allows you to easily find your dish of choice. You can apply filters such as a search by the country of origin for each dish, a sort by ratings, and a search by distance, which allows you to narrow your search down to a certain radius. Our map allows you to browse and visually see the country of origin which is represented by the flag of each country. 
+*~~Lets say you just moved to NYC and are craving your grandmas homecooked tawainese food.~~ Our app allows you to easily find your dish of choice. You can apply filters such as a search by the country of origin for each dish, a sort by ratings, and a search by distance, which allows you to narrow your search down to a certain radius. Our map allows you to browse and visually see the country of origin which is represented by the flag of each country. 
  
 (show vendor mode switch in demo)
 
@@ -32,7 +33,7 @@ in demo:
 * show on the map
 
 ### Tech Stack
-* Our app is built with React, Node, and express / postgres. Our styling is done mainly with the Material UI library. Our apps features are centered around the google maps api in order to render a map, fetch geocoordinates for addresses, and locate where ever you are in the world. 
+* Our app is built with React, Node, and express / postgres. Our styling was done using the Material UI library. Our app's features were built around the google maps api, which we used to render a map, fetch geocoordinates for addresses, and locate where ever you are in the world. 
 
 ### Challenges We Faced
 * Google maps api outage
@@ -40,7 +41,6 @@ in demo:
 
 ### TeamWork
 * Pair programmed entire project so everyone could learn all aspects of the project
-
 
 ### Further developments (30-60 sec): in the future, we'd like to explore x and y, etc.
 * ~~only load options within view window of map~~
