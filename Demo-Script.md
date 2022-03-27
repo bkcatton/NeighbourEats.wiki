@@ -37,7 +37,7 @@ in demo:
 
 ### Challenges We Faced
 * Google maps api outage
-* Planned extensively before coding, using state management diagrams, ERD's, Route Planning, Wireframing
+* Planned out our entire project before writing any code, using state management diagrams, ERD's, Route Planning, Wireframing
 
 ### TeamWork
 * Pair programmed entire project so everyone could learn all aspects of the project
