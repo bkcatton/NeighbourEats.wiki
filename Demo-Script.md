@@ -6,7 +6,7 @@ Hi everyone, we're the group behind NeighbourboodEats. My name is Albert and I'm
 
 For our project, we wanted to build an app that would allow neighbours to buy and sell homecooked food to each other. 
 So imagine you move to a new city and you miss your grandmas homecooked meals. You feel like restaurants just arent quite the same. 
-Using our app you can easily find a replacement grandma in your new city selling her homecooked dish that might be just as good or maybe even better than your real grandma's homecooked dishes.
+Using our interactive map, you can easily find a replacement grandma in your new city selling her own homecooked dishes ~~that might be just as good or maybe even better than your real grandma's homecooked dishes.~~
 
 ### Walk-through of the main features (120-150 sec): tech stack, challenges
 
