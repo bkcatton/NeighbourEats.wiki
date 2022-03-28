@@ -1,6 +1,6 @@
 ### Introductions (15-20 sec): tell the audience your name & your background! 
 
-Hi everyone, we're the group behind NeighbourboodEats. My name is Albert and I'm here with my teammates Ben and Christian. We are three UBC grads transitioning into software development. 
+Hi everyone, we're the group behind NeighbourEats. My name is Albert and I'm here with my teammates Ben and Christian. We are three UBC grads transitioning into software development. 
 
 ### Inspiration for the project (30-45 sec): the user story, pitch
 
@@ -10,7 +10,7 @@ Using our interactive map, you can easily find a replacement grandma in your new
 
 ### Walk-through of the main features (120-150 sec): tech stack, challenges
 
-On our browse page, you can easily search for different dishes, sort by different fields such as the dish name, country style, price, and rating, and also filter vendors by their distance away from you, how far you're willing to walk to get to a dish. Our map allows you to browse and visually see all the different dishes being sold, and each dish's cultural style represented by the country's flag. My teammate Ben will now go througha walkthrough of how everything works.
+On our browse page, you can easily search for different dishes, sort by different fields, and also filter vendors by their distance away from you, how far you're willing to walk to get to a dish. Our map lets you browse and visually see all the different dishes being sold, and each dish's cultural style represented by the country's flag. My teammate Ben will now do a walkthrough of how users would use NeighbourEats.
  
 **Log in as user 3 - make sure buyer mode is on**
 
