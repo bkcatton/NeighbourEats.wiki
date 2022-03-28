@@ -29,6 +29,10 @@ in demo:
 
 **Switch to vendor mode - as current logged in user**
 
+* go to current orders
+
+**Switch to User 13**
+
 * add a new dish
 * show on the map
 
