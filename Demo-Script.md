@@ -12,7 +12,7 @@ Using our interactive map, you can easily find a replacement grandma in your new
 
 *~~Lets say you just moved to NYC and are craving your grandmas homecooked tawainese food.interface allows you to easily find what you're looking for.~~ Using our app, you can search for dishes, sort by different fields such as ..., and filter vendors by their distance away from you~~, which allows you to narrow your search down to a certain radius.~~ Our map allows you to browse and visually see all the different dishes being sold, and each dish's cultural style represented by the country's flag. 
  
-(show vendor mode switch in demo)
+Log in as user 3 - make sure buyer mode is on
 
 in demo:
 1. search by distance first
