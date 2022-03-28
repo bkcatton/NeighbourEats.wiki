@@ -27,9 +27,8 @@ in demo:
 * add a review
 
 
-**Switch to vendor mode - as logged in user**
+**Switch to vendor mode - as current logged in user**
 
-* show the order that was just received
 * add a new dish
 * show on the map
 
