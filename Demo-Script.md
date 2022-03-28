@@ -12,22 +12,23 @@ Using our interactive map, you can easily find a replacement grandma in your new
 
 *~~Lets say you just moved to NYC and are craving your grandmas homecooked tawainese food.interface allows you to easily find what you're looking for.~~ Using our app, you can search for dishes, sort by different fields such as ..., and filter vendors by their distance away from you~~, which allows you to narrow your search down to a certain radius.~~ Our map allows you to browse and visually see all the different dishes being sold, and each dish's cultural style represented by the country's flag. 
  
-Log in as user 3 - make sure buyer mode is on
+**Log in as user 3 - make sure buyer mode is on**
 
 in demo:
 1. search by distance first
 1. sort by rating
 1. search by Taiwan
-1. Select the dish with the highest rating
+1. Select the dish with the lowest price
 
-* I am pretty hungry, so lets add both dishes to the cart. 
-* (in the cart)
+**In cart:**
 * Remove a dish
 * Pay in cart using stripe demo card info
 * go to previous order
 * add a review
 
-* Switch to vendor mode
+
+**Switch to vendor mode - as logged in user**
+
 * show the order that was just received
 * add a new dish
 * show on the map
