@@ -37,11 +37,11 @@ in demo:
 * show on the map
 
 ### Tech Stack
-* Our app is built with React, Node, and express / postgres. Our styling was done using the Material UI library. Our app's features were built around the google maps api, which we used to render a map, fetch geocoordinates for addresses, and locate where ever you are in the world. 
+* Our app is built with React, Node, and express / postgres. Our styling was done using the Material UI library. Our app's features were built around the google maps API, which we used to render a map, fetch geocoordinates for addresses, and locate where ever you are in the world. 
 
 ### Challenges We Faced
-* Google maps api outage
-* Planned out our entire project before writing any code, using state management diagrams, ERD's, Route Planning, Wireframing
+One challenge that we faced was when we were setting up the map on our browse page, the map was not loading. This confused all of us, because looking at the header responses we were getting all the status codes we needed, but when looking in the console, there were internal server errors. This not only gave us a great opportunity to learn about troubleshooting and debugging, but also taught us a valuable lesson we cannot rely on external resources 100% of the time. When we develop this app further, we will integrate a failsafe method of making our app functional without the google maps API. We were able to mitigate most of the common challenges when developing an application through pair programming throughout the entire project, clear communication, and planning out extensively before writing any code, using State Management Diagrams, ERD's, Route Planning and Wireframing, referring to these documents whenever starting anything new.
+
 
 ### TeamWork
 * Pair programmed entire project so everyone could learn all aspects of the project
