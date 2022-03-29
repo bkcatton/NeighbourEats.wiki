@@ -4,9 +4,9 @@ Hi everyone, we're the group behind NeighbourEats. My name is Albert and I'm her
 
 ### Inspiration for the project (30-45 sec): the user story, pitch
 
-For our project, we wanted to build an app that would allow neighbours to buy and sell homecooked food to each other. Specifically, we wanted to create a feature that would allow users to specify the cultural style of a dish, to help users connect users more easily with the dish they're looking for.
+For our project, we wanted to build an app that would allow neighbours to buy and sell homecooked food to each other. Specifically, we wanted to create a feature that would allow users to specify the cultural style of a dish, to help users find the dish they're looking for more easily.
 So imagine you move to a new city and you miss your grandma's home-cooked Taiwanese meals. You feel like restaurants just aren't quite the same. 
-Using our interactive map, you can easily find a replacement grandma in your new city selling her own home-cooked Taiwanese dishes, so you can still get access to your favourite dishes away from home.
+Using our interactive map, you can easily find a replacement grandma in your new city selling her own home-cooked Taiwanese dishes, so you can still get access to your favorite dishes away from home.
 
 ### Walk-through of the main features (120-150 sec): tech stack, challenges
 
